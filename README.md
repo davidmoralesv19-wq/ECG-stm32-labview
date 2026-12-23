@@ -32,7 +32,7 @@ Resultados principales (valores del informe):
 - Frecuencia cardíaca: entre 67 y 68 BPM con la señal de prueba de 68 BPM.
 - Atenuación de la banda de 60 Hz en los registros de LabVIEW: unos 42 dB.
 
-La señal de prueba se basa en el canal MLII del registro 100 de MIT-BIH (PhysioNet), remuestreado a 200 Hz y modificado a unos 68 BPM.
+
 
 ## 2. Hardware de acondicionamiento
 
